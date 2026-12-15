@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+.env*
+*.tsbuildinfo
+.pnpm-store
+/projects/
+Muhammad_Waleed_Ahmad_Updated_Resume.pdf
+AGENTS.md
